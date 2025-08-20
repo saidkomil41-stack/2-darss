@@ -1,0 +1,72 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background: #2a5d5a;
+}
+h1{
+    color: #ffffff;
+
+
+font-size: 64px;
+font-weight: 600;
+margin: auto ;
+width: 636px;
+height: 116px;
+padding: 23px;
+text-align: justify;
+    background: #311313;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 78px;
+}
+.ota{
+    box-sizing: border-box;
+border: 10px solid rgba(255, 6, 6, 1);
+background: #000000;
+width: 1000px;
+height: 638px;
+margin: auto;
+}
+.bola{
+    background: rgba(31, 232, 183, 1);
+    width: 896px;
+    height: 259px;
+    padding-top: 54px;
+    padding-bottom: 54px;
+    padding-left: 40px;
+    padding-right: 40px;
+    color: rgba(0, 0, 0, 1);
+    margin-bottom: 30px;
+
+
+color: rgba(0, 0, 0, 1);
+font-size: 24px;
+font-weight: 600;
+margin: auto;
+margin-top: 45px;
+
+text-align: justify;
+}
+.qiz{
+     background: rgba(31, 232, 183, 1);
+    width: 896px;
+    height: 259px;
+    padding-top: 54px;
+    padding-bottom: 54px;
+    padding-left: 40px;
+    padding-right: 40px;
+    color: rgba(0, 0, 0, 1);
+    margin-bottom: 30px;
+
+
+color: rgba(0, 0, 0, 1);
+font-size: 24px;
+font-weight: 600;
+margin: auto;
+margin-top: 30px;
+
+text-align: justify;
+}
